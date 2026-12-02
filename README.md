@@ -37,7 +37,10 @@ Desarrollador apasionado por las tecnológicas. Me encanta aprender cosas nuevas
 Mi asistente personal, casi tan perfecto como el de IornMan.
 
 ### [RubioSurvivor](https://github.com/jblonde/RubioSurvivor)
-Semanas de aburrimiento sirven para realizar mis primeros videojuegos.
+Horas de trabajo sirven para realizar mis primeros videojuegos.
+
+### [AtrapaElTesoro](https://github.com/jblonde/AtrapaElTesoro)
+Primer juego que luego servirá de desarrollo para RubioSurvivor.
 
 ### [Proyectobjj](https://github.com/jblonde/proyectobjj)
 Buscador de gimnasios de artes marciales por zonas, actualmente bajo desarrollo. Tecnologías: React, Js, Py.
