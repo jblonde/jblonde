@@ -34,7 +34,7 @@ Desarrollador apasionado por las tecnológicas. Me encanta aprender cosas nuevas
 ## 🌟 Proyectos destacados
 
 ### [Portfolio](https://jblonde.github.io/portfolio/)
-Mi propio portfolio a modo de de pagina web, bonito diseño para saber más de mi.
+Accede a mi web para saber más de mi.
 
 ### [J.A.R.V.I.S.](https://github.com/jblonde/RubioDesk-JARVIS)
 Mi asistente personal, casi tan perfecto como el de IornMan.
