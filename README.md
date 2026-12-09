@@ -36,7 +36,7 @@ Desarrollador apasionado por las tecnológicas. Me encanta aprender cosas nuevas
 ### [Portfolio](https://jblonde.github.io/portfolio/)
 Accede a mi web para saber más de mi.
 
-### [Tarjeta](https://github.com/jblonde/TargetaFallout)
+### [Tarjeta](https://jblonde.github.io/TargetaFallout/)
 Tarjeta de visita estilo fallout, actualmente funcionando en producción.
 
 ### [J.A.R.V.I.S.](https://github.com/jblonde/RubioDesk-JARVIS)
