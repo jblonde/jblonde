@@ -31,7 +31,7 @@ Desarrollador apasionado por las tecnológicas. Me encanta aprender cosas nuevas
 ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
 
 
-## 🌟 Proyectos destacados
+## 🌟 Proyectos 
 
 ### [Portfolio](https://jblonde.github.io/portfolio/)
 Accede a mi web para saber más de mi.
