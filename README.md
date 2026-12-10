@@ -51,9 +51,6 @@ Horas de trabajo sirven para realizar mis primeros videojuegos.
 ### [AtrapaElTesoro](https://github.com/jblonde/AtrapaElTesoro)
 Primer juego que luego servirá de desarrollo para RubioSurvivor.
 
-### [Proyectobjj](https://github.com/jblonde/proyectobjj)
-Buscador de gimnasios de artes marciales por zonas, actualmente bajo desarrollo. Tecnologías: React, Js, Py.
-
 ### [NotasOK](https://github.com/jblonde/NotasOK)
 Sistema que sirve a los docentes para hacer una media de las notas. Tecnologías: Java.
 
