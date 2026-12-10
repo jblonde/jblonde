@@ -36,6 +36,9 @@ Desarrollador apasionado por las tecnológicas. Me encanta aprender cosas nuevas
 ### [Portfolio](https://jblonde.github.io/portfolio/)
 Accede a mi web para saber más de mi.
 
+### [FightFinder](https://github.com/jblonde/FightFinder)
+Aplicación web para buscar un gimnasio de artes marciales, actualmente bajo desarrollo.
+
 ### [Tarjeta](https://jblonde.github.io/TargetaFallout/)
 Tarjeta de visita estilo fallout, actualmente funcionando en producción.
 
